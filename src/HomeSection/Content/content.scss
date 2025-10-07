@@ -1,0 +1,250 @@
+.parent {
+    background-color: #000D51;
+
+    .main-sect {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 2rem;
+        padding: 0 1rem;
+
+        // Left Part
+        .left-part {
+            padding: 156px 0;
+            text-align: center;
+            max-width: 100%;
+
+            span {
+                font-size: 16px;
+                font-weight: 400;
+                color: #FFFFFFCC;
+                text-transform: uppercase;
+                display: block;
+            }
+
+            h2 {
+                font-size: 1.75rem;
+                font-weight: 600;
+                color: #F7F6F6;
+                padding-bottom: 1.5rem;
+                padding-top: 0.5rem;
+                line-height: 1.3;
+            }
+
+            p {
+                font-size: 16px;
+                font-weight: 400;
+                color: #FFFFFFCC;
+                padding-bottom: 2rem;
+                line-height: 1.6;
+            }
+
+            button {
+                font-size: 1rem;
+                font-weight: 600;
+                color: #FFFFFF;
+                background-color: #2460FD;
+                padding: 13px 43px;
+                border: none;
+                cursor: pointer;
+                transition: all 0.3s ease;
+                border: 2px solid #2460fd;
+
+
+                &:hover {
+                    background: transparent;
+                    color: #2460fd;
+                    border: 2px solid #2460FD;
+                }
+            }
+        }
+
+        // Right Part
+        .right-part {
+            padding: 120px 0;
+            width: 100%;
+            display: flex;
+            justify-content: center;
+
+            img {
+                max-width: 100%;
+                height: auto;
+            }
+        }
+    }
+
+    // Tablet Styles
+    @media (min-width: 768px) {
+        .main-sect {
+            flex-direction: row;
+            align-items: center;
+            gap: 4rem;
+            padding: 0 2rem;
+
+            .left-part {
+                padding: 4rem 0;
+                text-align: left;
+                flex: 1;
+
+                span {
+                    font-size: 15px;
+                }
+
+                h2 {
+                    font-size: 2.25rem;
+                    padding-bottom: 1.75rem;
+                }
+
+                p {
+                    font-size: 1.05rem;
+                    padding-bottom: 2.5rem;
+                }
+
+                button {
+                    font-size: 1.1rem;
+                    padding: 13px 36px;
+                }
+            }
+
+            .right-part {
+                padding: 3rem 0;
+                flex: 1;
+                display: flex;
+                justify-content: flex-end;
+
+                img {
+                    max-width: 90%;
+                }
+            }
+        }
+    }
+
+    @media (max-width: 1024px) {
+        .main-sect {
+            max-width: 88%;
+            margin: 0 auto;
+        }
+
+    }
+
+    // Desktop Styles
+    @media (min-width: 1024px) {
+        .main-sect {
+            gap: 4rem;
+            max-width: 1200px;
+            margin: 0 auto;
+
+            .left-part {
+                padding: 5rem 0;
+
+                span {
+                    font-size: 16px;
+                }
+
+                h2 {
+                    font-size: 2.5rem;
+                    padding-bottom: 2rem;
+                }
+
+                p {
+                    font-size: 1.1rem;
+                    padding-bottom: 3rem;
+                }
+
+                button {
+                    font-size: 1.1rem;
+                    padding: 13px 40px;
+                }
+            }
+
+            .right-part {
+                padding: 4rem 0;
+
+                img {
+                    max-width: 100%;
+                }
+            }
+        }
+    }
+
+    // Large Desktop Styles
+    @media (min-width: 1280px) {
+        .main-sect {
+            gap: 8rem;
+
+            .left-part {
+                padding: 6rem 0;
+
+                h2 {
+                    font-size: 2.5rem;
+                }
+
+                p {
+                    font-size: 1.15rem;
+                }
+
+                button {
+                    font-size: 1.2rem;
+                    padding: 15px 45px;
+                }
+            }
+
+            .right-part {
+                padding: 5rem 0;
+            }
+        }
+    }
+
+    // Small Mobile Optimization
+    @media (max-width: 375px) {
+        .main-sect {
+            padding: 0 0.5rem;
+            gap: 1.5rem;
+
+            .left-part {
+                // padding: 2rem 0;
+
+                span {
+                    font-size: 13px;
+                }
+
+                h2 {
+                    font-size: 1.5rem;
+                    padding-bottom: 1rem;
+                }
+
+                p {
+                    font-size: 0.95rem;
+                    padding-bottom: 1.5rem;
+                }
+
+                button {
+                    font-size: 0.95rem;
+                    padding: 10px 28px;
+                }
+            }
+
+
+        }
+    }
+
+
+    @media (max-width: 765px) {
+        .main-sect {
+            .left-part {
+                padding-top: 5rem;
+                padding-bottom: 0rem;
+            }
+
+            .right-part {
+                padding: 2rem 0;
+
+                img {
+                    height: 350px;
+                }
+            }
+        }
+    }
+
+
+}

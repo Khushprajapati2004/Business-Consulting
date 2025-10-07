@@ -1,0 +1,84 @@
+.bg-part {
+
+    background-image: url('../../../assets/blur.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    .newsletter {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 2rem;
+        padding: 8rem 0;
+
+        .headline {
+            color: white;
+            font-size: 40px;
+            font-weight: 600;
+            text-align: center;
+        }
+
+        .tagline-para {
+            font-size: 16px;
+            font-weight: 400;
+            text-align: center;
+            color: white;
+        }
+
+        .btn-div {
+
+            .cta-btn {
+                font-size: 18px;
+                font-weight: 600;
+                background: #2460fd;
+                color: white;
+                padding: 12px 36px;
+                border: 2px solid #2460fd;
+                cursor: pointer;
+                transition: all 0.3s ease;
+
+                &:hover {
+                    background: transparent;
+                    color: #2460fd;
+                }
+            }
+        }
+    }
+}
+
+@media (max-width: 800px) {
+    .bg-part {
+        .newsletter {
+            .headline {
+                font-size: 30px;
+            }
+
+            .tagline-para {
+                font-size: 14px;
+            }
+        }
+    }
+}
+
+@media (max-width: 500px) {
+    .bg-part {
+        .newsletter {
+            max-width: 90%;
+
+            .headline {
+                font-size: 26px;
+            }
+
+            .tagline-para {
+                font-size: 12px;
+            }
+
+            .btn-div {
+                .cta-btn {
+                    padding: 11px 32px;
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,59 @@
+.main_states {
+    background-color: white;
+
+    .states {
+        display: flex;
+        justify-content: space-between;
+        align-content: center;
+        padding: 52px 0px;
+
+        p {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            color: #000D5180;
+            font-size: 20px;
+            font-weight: 400;
+
+            span {
+                color: #000D51;
+                font-size: 60px;
+                font-weight: 700;
+            }
+        }
+    }
+}
+
+
+@media (max-width: 1024px) {
+    .states {
+        max-width: 88%;
+        margin-right: auto;
+        margin-left: auto;
+    }
+}
+
+@media (max-width: 620px) {
+    .main_states {
+        .states {
+            p {
+                font-size: 16px;
+
+                span {
+                    font-size: 40px;
+                }
+            }
+        }
+    }
+}
+
+@media (max-width: 480px) {
+    .main_states {
+        .states {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+            padding: 40px 0;
+        }
+    }
+}

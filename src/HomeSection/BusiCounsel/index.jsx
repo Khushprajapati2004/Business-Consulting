@@ -1,0 +1,87 @@
+import React from 'react';
+import './busicounsel.scss';
+import Img from '../../assets/blur.png';
+
+const Data = [
+  {
+    id: 1,
+    title: 'Advisory services',
+    description:
+      'Suscipit feugiat purus ac nunc amet. Id pulvinar arcu nibh orci non rhoncus lobortis id neque. Sed lorem ut nulla tortor sit eget felis.',
+  },
+  {
+    id: 2,
+    title: 'Financing',
+    description:
+      'Suscipit feugiat purus ac nunc amet. Id pulvinar arcu nibh orci non rhoncus lobortis id neque. Sed lorem ut nulla tortor sit eget felis.',
+  },
+  {
+    id: 3,
+    title: 'Capital',
+    description:
+      'Suscipit feugiat purus ac nunc amet. Id pulvinar arcu nibh orci non rhoncus lobortis id neque. Sed lorem ut nulla tortor sit eget felis.',
+  },
+];
+
+const BusiCounsel = () => {
+  return (
+    <section className="main-section">
+      {/* LEFT SIDE */}
+      <div className="left-side">
+        <img src={Img} alt="Blur background" />
+      </div>
+
+      {/* RIGHT SIDE */}
+      <div className="right-side">
+        <p className="subtitle">BUSINESS CONSULTING</p>
+        <h2 className="heading">
+          The right advice for a brighter financial future
+        </h2>
+
+        <div className="cards">
+          {Data.map((item) => (
+            <div className="data-card" key={item.id}>
+              <div className="icon">
+                <svg
+                  width="29"
+                  height="29"
+                  viewBox="0 0 29 29"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M14.5007 26.1666C20.944 26.1666 26.1673 20.9432 26.1673 14.4999C26.1673 8.0566 20.944 2.83325 14.5007 2.83325C8.05733 2.83325 2.83398 8.0566 2.83398 14.4999C2.83398 20.9432 8.05733 26.1666 14.5007 26.1666Z"
+                    stroke="#2460FD"
+                    strokeWidth="2"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                  />
+                  <path
+                    d="M14.5 19.1666L19.1667 14.4999L14.5 9.83325"
+                    stroke="#2460FD"
+                    strokeWidth="2"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                  />
+                  <path
+                    d="M9.83398 14.5H19.1673"
+                    stroke="#2460FD"
+                    strokeWidth="2"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                  />
+                </svg>
+              </div>
+              <div className="text">
+                <h3>{item.title}</h3>
+                <p>{item.description}</p>
+              </div>
+            </div>
+          ))}
+        </div>
+      </div>
+    </section>
+  );
+};
+
+export default BusiCounsel;
